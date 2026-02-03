@@ -1,0 +1,11 @@
+# for propper boot
+arm_64bit=0
+kernel=kernel8.img
+
+# added to ensure frequency stays consitent
+arm_freq=1500
+arm_freq_min=1500
+force_turbo=1
+
+#any optional aditions can be found at https://www.raspberrypi.com/documentation/computers/config_txt.html 
+disable_splash=1
