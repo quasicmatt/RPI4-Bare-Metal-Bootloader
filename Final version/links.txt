@@ -1,0 +1,3 @@
+links to sites
+putty: https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html 
+drivers for uart: https://www.pololu.com/docs/0j7/all

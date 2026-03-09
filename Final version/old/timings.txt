@@ -1,0 +1,18 @@
+delays
+  mov r8, #50000
+  mov r9, #0x60000
+
+  BMC
+  1) 26.25
+  2) 26.26
+  3) 26.11
+
+  BM
+  1) 25:44.51   (due to how long it took only 1 test was done point is proven anyway with just one)
+
+  PIOS
+  1)22.03
+  2)21.75
+  3)21.83
+  
+    
